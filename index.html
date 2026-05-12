@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Inambao Akufuna</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0f1e;
+            color: #f0f0f0;
+            line-height: 1.5;
+            min-height: 100vh;
+            /* BACKGROUND PLACEHOLDER - replace URL with your GitHub raw background link for contact page */
+            background-image: url('PUT_YOUR_GITHUB_BACKGROUND_IMAGE_URL_HERE');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+        .container { max-width: 1000px; margin: 0 auto; padding: 30px 5% 60px; }
+        .site-header {
+            background: rgba(0, 0, 0, 0.65);
+            backdrop-filter: blur(6px);
+            padding: 16px 5%;
+            border-bottom: 1px solid rgba(255,140,0,0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-bar { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 12px; }
+        .nav-bar a {
+            text-decoration: none; color: white; font-weight: bold; text-transform: uppercase;
+            font-size: 0.9rem; padding: 8px 18px; border-radius: 30px;
+            transition: 0.25s; background: rgba(255,255,255,0.05);
+        }
+        .nav-bar a:hover, .nav-bar a.active { background: #ff8c00; color: #0a0f1e; transform: translateY(-2px); }
+        h1 { font-size: 2.8rem; margin-bottom: 25px; border-left: 5px solid #ff8c00; padding-left: 20px; }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 28px;
+            margin: 40px 0 30px;
+        }
+        .info-card {
+            background: rgba(30, 30, 45, 0.85);
+            backdrop-filter: blur(4px);
+            padding: 28px;
+            border-radius: 28px;
+            border: 1px solid rgba(255,140,0,0.3);
+            transition: 0.2s;
+        }
+        .info-card h3 { color: #ffaa44; margin-bottom: 12px; }
+        .contact-details {
+            background: rgba(20, 20, 35, 0.85);
+            backdrop-filter: blur(6px);
+            padding: 32px;
+            border-radius: 36px;
+            margin: 30px 0;
+            text-align: center;
+            border: 1px solid #ff8c0066;
+        }
+        .contact-email {
+            font-size: 1.6rem;
+            font-weight: bold;
+            color: #ffaa55;
+            word-break: break-all;
+            margin: 12px 0;
+        }
+        .btn-send {
+            background: #ff8c00;
+            border: none;
+            color: #0a0f1e;
+            font-weight: bold;
+            padding: 12px 32px;
+            font-size: 1rem;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.2s;
+            margin-top: 12px;
+        }
+        .btn-send:hover { background: #ffaa33; transform: scale(1.02); }
+        .back-home {
+            display: inline-block;
+            background: #dc2626;
+            color: white;
+            padding: 12px 32px;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: 0.2s;
+            margin-top: 15px;
+        }
+        .back-home:hover { background: #b91c1c; transform: translateY(-2px); }
+        footer { text-align: center; padding: 25px 5%; background: rgba(0,0,0,0.7); margin-top: 50px; border-top: 1px solid rgba(255,140,0,0.3);}
+        @media (max-width:700px){ h1{font-size:2rem;} .contact-email{font-size:1.2rem;} }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="nav-bar">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="contact.html" class="active">CONTACT ME</a>
+    </div>
+</header>
+<div class="container">
+    <h1>Contact Me</h1>
+    <div class="info-grid">
+        <div class="info-card"><h3>🛡️ Vulnerability Assessment</h3><p>Deep-dive analysis of digital infrastructure — identify gaps before exploitation.</p></div>
+        <div class="info-card"><h3>📘 Information Security</h3><p>Strategic frameworks to protect data, risk management & compliance guidance.</p></div>
+    </div>
+    
+    <div class="contact-details">
+        <p style="font-size:1.4rem;">📬 Ready to secure your future? Let's connect.</p>
+        <p>📧 Reach out directly:</p>
+        <div class="contact-email">contact@inambaoakufuna.com</div>
+        <p>📞 Phone: +260 XXX XXX XXX</p>
+        <button class="btn-send" id="messageBtn">💬 Send Message</button>
+        <p style="margin-top: 8px; font-size:0.85rem;">(Demo notification — your message matters!)</p>
+    </div>
+    
+    <div style="text-align: center;">
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </div>
+</div>
+<footer>© 2026 INAMBAO AKUFUNA — Let's build safer systems together</footer>
+<script>
+    document.getElementById('messageBtn')?.addEventListener('click', function(){
+        alert("📨 Thank you for reaching out! Inambao will get back to you soon. (Demo) \nEmail: contact@inambaoakufuna.com");
+    });
+</script>
+</body>
+</html>
